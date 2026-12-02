@@ -80,6 +80,6 @@ print("IQR:", iqr)
 ```
 
 <img width="141" height="78" alt="image" src="https://github.com/user-attachments/assets/e7c1d16b-1015-43e1-ae8c-a68491d62852" />
-
+```
 # Result
           <<include your Result here>>
