@@ -111,6 +111,8 @@ for col in df.select_dtypes(include="number").columns:
     plt.ylabel(col)
     plt.show()
 ```
+<img width="422" height="534" alt="image" src="https://github.com/user-attachments/assets/eb4b43fe-4c5d-48cd-bac2-2ed771d3f912" />
+
 ```
 import pandas as pd
 import numpy as np
@@ -155,6 +157,8 @@ for col in df.select_dtypes(include="number").columns:
     print("\nZ-score outliers in", col)
     print(outliers if not outliers.empty else "None")
 ```
+<img width="361" height="485" alt="image" src="https://github.com/user-attachments/assets/07a0b121-b05a-4432-89ef-18020dd467a0" />
+
 ```
 import pandas as pd
 import numpy as np
@@ -198,3 +202,7 @@ for col in df.select_dtypes(include="number").columns:
     print("\nZ-score outliers in", col)
     print(outliers if not outliers.empty else "None")
 ```
+<img width="455" height="749" alt="image" src="https://github.com/user-attachments/assets/d5ece030-cbc5-438f-a4a9-cbee56d1b08f" />
+<img width="277" height="753" alt="image" src="https://github.com/user-attachments/assets/a7d3eaad-f20c-4e2c-b697-6cb37a197168" />
+<img width="227" height="635" alt="image" src="https://github.com/user-attachments/assets/187ad0f1-ff70-4da9-8f16-f401ad223681" />
+<img width="186" height="326" alt="image" src="https://github.com/user-attachments/assets/ad4ae48a-db77-445f-823f-37f38de5ded7" />
